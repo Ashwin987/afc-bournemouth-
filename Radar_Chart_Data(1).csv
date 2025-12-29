@@ -1,0 +1,31 @@
+Player,Metric,Value
+Anatolii Trubin,Expected_PSxG_plus_minus,-5.0
+Anatolii Trubin,Sweeper_OPA_per90,0.67
+Anatolii Trubin,Sweeper_AvgDist,12.4
+Anatolii Trubin,Launched_CmpPercent,0.266
+Anatolii Trubin,Save%,0.72
+Andriy Lunin,Expected_PSxG_plus_minus,14.4
+Andriy Lunin,Sweeper_OPA_per90,0.9
+Andriy Lunin,Sweeper_AvgDist,13.0
+Andriy Lunin,Launched_CmpPercent,0.202
+Andriy Lunin,Save%,0.643
+Kepa Arrizabalaga,Expected_PSxG_plus_minus,2.0
+Kepa Arrizabalaga,Sweeper_OPA_per90,1.57
+Kepa Arrizabalaga,Sweeper_AvgDist,13.4
+Kepa Arrizabalaga,Launched_CmpPercent,0.365
+Kepa Arrizabalaga,Save%,0.77
+League Average - UCL,Expected_PSxG_plus_minus,1.02
+League Average - UCL,Sweeper_OPA_per90,1.17
+League Average - UCL,Sweeper_AvgDist,13.0
+League Average - UCL,Launched_CmpPercent,0.66
+League Average - UCL,Save%,0.713
+League Average - La Liga,Expected_PSxG_plus_minus,1.13
+League Average - La Liga,Sweeper_OPA_per90,0.96
+League Average - La Liga,Sweeper_AvgDist,13.6
+League Average - La Liga,Launched_CmpPercent,0.685
+League Average - La Liga,Save%,0.702
+League Average - EPL,Expected_PSxG_plus_minus,1.38
+League Average - EPL,Sweeper_OPA_per90,1.05
+League Average - EPL,Sweeper_AvgDist,13.4
+League Average - EPL,Launched_CmpPercent,0.698
+League Average - EPL,Save%,0.705

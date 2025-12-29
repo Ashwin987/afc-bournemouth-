@@ -1,0 +1,4 @@
+Name,Nation,Position,Age,90s Played,Goals_GA,Penalty Kicks Allowed,Free Kick Goals Allowed,Corner Goals Allowed,Own Goals,Expected_PSxG,Expected_PSxG/SoT,Expected_PSxG+/-,Expected_/90,Launched_Cmp,Launched_Att,Launched_Cmp%,Passes_Att (GK),Passes_Thr,Passes_Launch%,Passes_AvgLen,Goal Kicks_Att,Goal Kicks_Launch%,Goal Kicks_AvgLen,Crosses_Opp,Crosses_Stp,Crosses_Stp%,Sweeper_#OPA,Sweeper_#OPA/90,Sweeper_AvgDist
+Kepa Arrizabalaga,ESP,GK,30-137,18,22,2,0,2,0,25.3,0.27,3.3,0.18,90,226,39.8,446,67,35.7,33.7,126,53.2,41.2,230,13,5.7,30,1.67,15.6
+Mark Travers,IRL,GK,25-275,5,5,0,1,1,0,9.5,0.38,4.5,0.9,33,73,45.2,103,29,41.7,36.3,39,76.9,55.8,63,1,1.6,5,1,12.9
+Neto,br BRA,GK,35-213,2,2,0,0,0,0,4.3,0.35,2.3,1.17,9,27,33.3,46,7,43.5,36.8,15,46.7,38.9,30,2,6.7,3,1.5,12.6
